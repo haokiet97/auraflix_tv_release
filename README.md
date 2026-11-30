@@ -49,9 +49,12 @@ Bản phát hành kèm APK cũng nằm ở tab **Releases**:
 
 **Trang tải nhanh (GitHub Pages):** <https://haokiet97.github.io/auraflix_tv_release/>
 
-**Link rút gọn luôn tải bản mới nhất (Downloader):** `is.gd/auraflixtv2` (dự phòng: `tinyurl.com/auraflixtv2`)
+**Link tải trực tiếp cho Downloader (luôn bản mới nhất):**
+- Ngắn: `is.gd/auraflixtv3`
+- Đầy đủ: <https://haokiet97.github.io/auraflix_tv_release/AuraFlixTV-latest.apk>
 
-> Link cũ `is.gd/auraflixtv` vẫn trỏ tới bản 1.0.0; hãy dùng link mới để nhận v1.1.0.
+> `is.gd/auraflixtv2` cũng hoạt động nhưng đang trỏ cố định tới v1.4.1; nên dùng `auraflixtv3`
+> để luôn nhận bản mới nhất.
 
 Kiểm tra file sau khi tải (Windows PowerShell):
 
@@ -120,7 +123,14 @@ Sau đó mở app **AuraFlix** trong hàng ứng dụng của Android TV.
 
 ### Cách 3 — qua Downloader
 
-Tải APK lên Google Drive/OneDrive rồi nhập link bằng app **Downloader** trên box.
+1. Cài app **Downloader** (AFTVnews) từ CH Play trên box.
+2. Mở Downloader, nhập một trong hai địa chỉ:
+   - `is.gd/auraflixtv3`
+   - `https://haokiet97.github.io/auraflix_tv_release/AuraFlixTV-latest.apk`
+3. Bấm **Go** → chờ tải xong → **Install**.
+4. Nếu bị chặn: bật *Cài đặt → Bảo mật → Nguồn không xác định* cho Downloader.
+
+Link trên luôn trả file `AuraFlixTV-latest.apk` (bản mới nhất) và không cần đăng nhập GitHub.
 
 ### Cập nhật từ bản cũ (OTA)
 
