@@ -1,6 +1,6 @@
 # AuraFlix TV — Hướng dẫn tính năng chi tiết
 
-> Phiên bản tài liệu: **1.4.0** (versionCode 8)
+> Phiên bản tài liệu: **1.4.1** (versionCode 9)
 > Nền tảng: Android TV / Google TV / TV Box · Android 5.0 (API 21) trở lên
 > Đã kiểm thử: N5Max · Amlogic S905X2 · Android 9 · 1920×1080 · remote + chuột + bàn phím USB
 
@@ -265,7 +265,8 @@ Không có tài khoản, không gửi dữ liệu cá nhân lên máy chủ. Xo�
 
 | Phiên bản | Nội dung chính |
 |---|---|
-| **1.4.0** | **Nhớ thiết bị điều khiển**: TV lưu danh sách điện thoại đã ghép, xoá từng thiết bị, không nhập PIN lại khi thiết bị còn trong danh sách ([CAST.md](CAST.md), [ghi chú](RELEASE_NOTES_v1.4.0.md)) |
+| **1.4.1** | **Ký release key chính thức** thay debug key; giữ tính năng nhớ thiết bị của 1.4.0. Phải gỡ app cũ trước khi cài ([ghi chú](RELEASE_NOTES_v1.4.1.md)) |
+| 1.4.0 | **Nhớ thiết bị điều khiển**: TV lưu danh sách điện thoại đã ghép, xoá từng thiết bị, không nhập PIN lại khi thiết bị còn trong danh sách ([CAST.md](CAST.md), [ghi chú](RELEASE_NOTES_v1.4.0.md)) |
 | 1.3.0 | **Điện thoại chọn phim/phát trên TV**; TV chia sẻ kho phim gần đây, chuyển phim mượt hơn ([ghi chú](RELEASE_NOTES_v1.3.0.md)) |
 | **1.2.0** | **Điều khiển bằng điện thoại** trong cùng Wi-Fi: ghép cặp PIN, chọn phim/phát trên TV từ mobile, tua/chuyển tập từ điện thoại ([CAST.md](CAST.md), [ghi chú](RELEASE_NOTES_v1.2.0.md)) |
 | 1.1.3 | **Giữ ◀/▶ để tua tăng tốc** (10→60 giây/bước), OSD tổng thời lượng tua; tài liệu tính năng chi tiết |

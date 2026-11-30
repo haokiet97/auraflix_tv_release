@@ -34,6 +34,7 @@ giao diện điều khiển hoàn toàn bằng remote.
 
 | Phiên bản | Tệp | Dung lượng | SHA-256 |
 |---|---|---|---|
+| 1.4.1 | [`AuraFlixTV-1.4.1.apk`](AuraFlixTV-1.4.1.apk) | 3.07 MB | `458F328E58D6AB578E81BCFB39FB82E4798E867E49F61418CFE2D098C839D0A3` |
 | 1.4.0 | [`AuraFlixTV-1.4.0.apk`](AuraFlixTV-1.4.0.apk) | 3.07 MB | `29F5F49FCA3DF7ABB59BE984AD12E478CCB291E9AC254C5C406AA08A5D5753C2` |
 | 1.3.0 | [`AuraFlixTV-1.3.0.apk`](AuraFlixTV-1.3.0.apk) | 3.07 MB | `5DFF7C45E9AA247466B1DFEEE233B91D59AFC4B4C1E18C47CF5CBB210E107A17` |
 | 1.2.0 | [`AuraFlixTV-1.2.0.apk`](AuraFlixTV-1.2.0.apk) | 3.07 MB | `29C69408C117D4A90CC5557238CE74B3D32F1441515ED5E600F93C8EB9F0022A` |
@@ -55,13 +56,14 @@ Bản phát hành kèm APK cũng nằm ở tab **Releases**:
 Kiểm tra file sau khi tải (Windows PowerShell):
 
 ```powershell
-Get-FileHash .\AuraFlixTV-1.4.0.apk -Algorithm SHA256
+Get-FileHash .\AuraFlixTV-1.4.1.apk -Algorithm SHA256
 ```
 
 ## Tải APK Mobile (điện thoại)
 
 | Phiên bản | Tệp | Dung lượng | SHA-256 |
 |---|---|---|---|
+| 1.3.1 | [`AuraFlixMobile-1.3.1.apk`](https://github.com/haokiet97/auraflix_mobile_release/releases/download/v1.3.1/AuraFlixMobile-1.3.1.apk) | 3.17 MB | `66DDCD9253DF06F23EB67DCDCBF3B4446F053CE544F4798B5D5261192BC4872B` |
 | 1.3.0 | [`AuraFlixMobile-1.3.0.apk`](https://github.com/haokiet97/auraflix_mobile_release/releases/download/v1.3.0/AuraFlixMobile-1.3.0.apk) | 3.16 MB | `DC48AA588AB590FE7D7097CA5613C5E8FCC9B1625088B19417793089513644BF` |
 | 1.2.0 | [`AuraFlixMobile-1.2.0.apk`](https://github.com/haokiet97/auraflix_mobile_release/releases/download/v1.2.0/AuraFlixMobile-1.2.0.apk) | 3.16 MB | `85406152C02A123809827E51AEADE0BF84296CBCAA63A62582E56DF4CB077644` |
 | 1.1.0 | [`AuraFlixMobile-1.1.0.apk`](https://github.com/haokiet97/auraflix_mobile_release/releases/download/v1.1.0/AuraFlixMobile-1.1.0.apk) | 3.13 MB | `4E86D2279A36CC32F09A4D0C87C99F60F6D161519505308C457F6B63399EB025` |
@@ -150,8 +152,11 @@ và `mobile/build/outputs/apk/release/mobile-release.apk` (bản điện thoại
 Cấu trúc module: `:shared` (dữ liệu + ViewModel dùng chung), `:app` (UI TV), `:mobile` (UI cảm ứng).
 
 
-Bản release hiện ký bằng debug keystore để tiện cài trực tiếp. Nếu phát hành chính thức,
-tạo keystore riêng và cấu hình `signingConfigs` trong `app/build.gradle.kts`.
+Bản release được ký bằng **release keystore riêng** (`keystore/auraflix-release.jks`), cấu hình qua
+`keystore.properties` (cả hai đều gitignore). Phải sao lưu keystore + mật khẩu.
+
+> Bản v1.4.0 trở về trước ký bằng debug keystore. Khi chuyển sang v1.4.1 phải **gỡ app cũ**
+> trước khi cài (Android không cho cập nhật khác chữ ký).
 
 ### Kiểm thử đã chạy
 
@@ -160,7 +165,7 @@ tạo keystore riêng và cấu hình `signingConfigs` trong `app/build.gradle.k
 | `assembleDebug` / `assembleRelease` | ✅ thành công, không lỗi biên dịch |
 | Unit test parse JSON + phiên bản + release notes + giao thức cast | ✅ 22/22 pass |
 | `aapt2 dump badging` | ✅ có `leanback-launchable-activity`, banner 320×180, minSdk 21, targetSdk 34 |
-| Kích thước APK release | 3.07 MB (v1.4.0) |
+| Kích thước APK release | 3.07 MB (v1.4.1) |
 | **Chạy thật trên box N5Max (S905X2, Android 9, 1920×1080@320dpi)** | ✅ xem phim 1080p bằng giải mã cứng `OMX.amlogic.avc.decoder` |
 | Tìm kiếm trên box | ✅ phím **Space** ở hàng cuối, gõ bàn phím, bấm chuột chèn khoảng trắng và mở phim |
 | Điều khiển trình phát trên box | ✅ OK/▲/▼ hiện thanh công cụ; ◀/▶ nhấn tua ±10s, **giữ để tua tăng dần** kèm OSD |

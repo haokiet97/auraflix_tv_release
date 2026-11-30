@@ -8,7 +8,7 @@ APK riêng, cài song song với bản TV (không ghi đè).
 | Hạng mục | Giá trị |
 |---|---|
 | Package | `com.auraflix.mobile` |
-| Phiên bản | 1.3.0 (versionCode 7) |
+| Phiên bản | 1.3.1 (versionCode 8) |
 | Module | `:mobile` |
 | Kích thước APK release | ~3.1 MB |
 | Yêu cầu | Android 5.0 (API 21) trở lên, màn hình cảm ứng |
@@ -70,8 +70,12 @@ $env:JAVA_HOME="C:\Users\<you>\AppData\Local\Programs\jdk17\jdk-17.0.21.1+2"
 .\gradlew.bat :app:testDebugUnitTest     # unit test dùng chung tầng dữ liệu
 ```
 
-APK release ký bằng **debug keystore** giống bản TV để tiện cài trực tiếp.
-Khi phát hành chính thức, tạo keystore riêng và cấu hình `signingConfigs` cho cả hai module.
+APK release được ký bằng **release keystore riêng** (`keystore/auraflix-release.jks`), cấu hình qua
+`keystore.properties` (cả hai đều gitignore). Phải sao lưu keystore + mật khẩu; mất keystore sẽ
+không thể phát hành bản cập nhật đè.
+
+> Bản v1.3.0 trở về trước ký bằng debug keystore. Khi chuyển sang v1.3.1 phải **gỡ app cũ**
+> trước khi cài (Android không cho cập nhật khác chữ ký).
 
 ## 4. Cài đặt
 
@@ -198,6 +202,13 @@ OTA tải APK vào `cache/updates`, xác thực SHA-256 (GitHub cung cấp `dige
 - TV xoá thiết bị/đổi PIN: báo rõ và cho nhập PIN lại.
 - Sửa lỗi nhập IP thủ công (`/info` luôn trả rỗng trước đây).
 - Bản phát hành: `AuraFlixMobile-1.3.0.apk` (versionCode 7) — cần TV **v1.4.0** để quản lý danh sách thiết bị.
+
+### Thay đổi v1.3.1 — ký release key chính thức
+
+- **Ký bằng release keystore riêng** thay cho debug keystore; giảm cảnh báo “debug certificate”.
+- Giữ nguyên tính năng v1.3.0: tự kết nối lại TV, nhớ nhiều TV, quản lý TV đã lưu.
+- **Phải gỡ app cũ trước khi cài** vì đổi chữ ký; dữ liệu cục bộ sẽ mất.
+- Bản phát hành: `AuraFlixMobile-1.3.1.apk` (versionCode 8) — cần TV **v1.4.1**.
 
 ## 7. Khác biệt so với bản TV
 
