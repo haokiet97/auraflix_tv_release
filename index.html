@@ -35,6 +35,9 @@
   }
   .cta small{font-weight:600; font-size:12px; opacity:.92; margin-top:4px}
   .cta:active{transform:translateY(1px)}
+  .cta-row{display:flex; flex-wrap:wrap; gap:12px; margin-top:28px}
+  .cta-row .cta{margin-top:0; font-size:18px; padding:16px 26px}
+  .cta.secondary{background:rgba(255,255,255,.08); color:var(--text); box-shadow:none; border:1px solid rgba(255,255,255,.12)}
   .meta{display:flex; flex-wrap:wrap; gap:8px; margin-top:18px}
   .chip{
     background:rgba(255,255,255,.08); color:var(--muted);
@@ -65,10 +68,14 @@
     Hỗ trợ phim lẻ, phim bộ, hoạt hình, TV Shows — phát 1080p bằng giải mã cứng.
   </p>
 
-  <a class="cta" href="AuraFlixTV-1.4.1.apk" download>
-    ⬇ Tải APK v1.4.1
-    <small>3.07 MB · Android 5.0+ · không cần Google Play</small>
-  </a>
+  <div class="cta-row">
+    <a class="cta" href="AuraFlixTV-1.4.1.apk" download>
+      ⬇ Tải APK v1.4.1
+      <small>3.07 MB · Android 5.0+ · không cần Google Play</small>
+    </a>
+    <a class="cta secondary" href="https://haokiet97.github.io/auraflix_mobile_release/">Bản dành cho Mobile</a>
+    <a class="cta secondary" href="https://github.com/haokiet97/auraflix_tv_release/releases">Lịch sử phiên bản</a>
+  </div>
 
   <div class="meta">
     <span class="chip">minSdk 21</span>
