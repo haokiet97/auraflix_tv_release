@@ -49,12 +49,13 @@ Bản phát hành kèm APK cũng nằm ở tab **Releases**:
 
 **Trang tải nhanh (GitHub Pages):** <https://haokiet97.github.io/auraflix_tv_release/>
 
-**Link tải trực tiếp cho Downloader (luôn bản mới nhất):**
-- Ngắn: `is.gd/auraflixtv3`
+**Tải bằng Downloader (luôn bản mới nhất):**
+- **Mã Downloader: `6988906`**
+- Link ngắn: `aftv.news/6988906` hoặc `is.gd/auraflixtv3`
 - Đầy đủ: <https://haokiet97.github.io/auraflix_tv_release/AuraFlixTV-latest.apk>
 
-> `is.gd/auraflixtv2` cũng hoạt động nhưng đang trỏ cố định tới v1.4.1; nên dùng `auraflixtv3`
-> để luôn nhận bản mới nhất.
+> Mã `6988906` trỏ tới file `AuraFlixTV-latest.apk` trên GitHub Pages, nên luôn tải bản mới nhất.
+> `is.gd/auraflixtv2` cũ vẫn tải được bản 1.4.1 nhưng không tự lên bản mới.
 
 Kiểm tra file sau khi tải (Windows PowerShell):
 
@@ -124,13 +125,14 @@ Sau đó mở app **AuraFlix** trong hàng ứng dụng của Android TV.
 ### Cách 3 — qua Downloader
 
 1. Cài app **Downloader** (AFTVnews) từ CH Play trên box.
-2. Mở Downloader, nhập một trong hai địa chỉ:
-   - `is.gd/auraflixtv3`
+2. Mở Downloader, nhập một trong các địa chỉ:
+   - **Mã Downloader: `6988906`**
+   - `aftv.news/6988906` hoặc `is.gd/auraflixtv3`
    - `https://haokiet97.github.io/auraflix_tv_release/AuraFlixTV-latest.apk`
 3. Bấm **Go** → chờ tải xong → **Install**.
 4. Nếu bị chặn: bật *Cài đặt → Bảo mật → Nguồn không xác định* cho Downloader.
 
-Link trên luôn trả file `AuraFlixTV-latest.apk` (bản mới nhất) và không cần đăng nhập GitHub.
+Mã/link trên luôn trả file `AuraFlixTV-latest.apk` (bản mới nhất) và không cần đăng nhập GitHub.
 
 ### Cập nhật từ bản cũ (OTA)
 
