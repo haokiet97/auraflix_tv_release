@@ -8,7 +8,7 @@ APK riêng, cài song song với bản TV (không ghi đè).
 | Hạng mục | Giá trị |
 |---|---|
 | Package | `com.auraflix.mobile` |
-| Phiên bản | 1.1.0 (versionCode 5) |
+| Phiên bản | 1.3.0 (versionCode 7) |
 | Module | `:mobile` |
 | Kích thước APK release | ~3.1 MB |
 | Yêu cầu | Android 5.0 (API 21) trở lên, màn hình cảm ứng |
@@ -55,7 +55,7 @@ APK riêng, cài song song với bản TV (không ghi đè).
 | Trình phát | ExoPlayer (Media3), tự xoay ngang, ẩn thanh hệ thống, chạm để hiện điều khiển, **double-tap trái/phải tua ±10 s**, **nhấn giữ để tua nhanh 2x**, **vuốt dọc nửa trái đổi độ sáng, nửa phải đổi âm lượng**, kéo seek bar, chọn tập/nguồn, tốc độ, tỉ lệ khung hình, tự chuyển tập sau 10 s |
 | Yêu thích | Grid poster, lưu bằng DataStore |
 | Cài đặt | Server mặc định, xem tiếp, domain API, **cập nhật OTA**, xoá lịch sử |
-| Điều khiển TV | Ghép cặp với TV cùng Wi-Fi bằng PIN; nút **Phát trên TV** ở màn Chi tiết; thanh mini "Đang phát trên TV"; bộ điều khiển phát/tạm dừng, tua ±10 s, thanh tua, chuyển tập, dừng trên TV |
+| Điều khiển TV | Ghép cặp với TV cùng Wi-Fi bằng PIN; tự kết nối lại khi mở app, nhớ nhiều TV; nút **Phát trên TV** ở màn Chi tiết; thanh mini "Đang phát trên TV"; bộ điều khiển phát/tạm dừng, tua ±10 s, thanh tua, chuyển tập, dừng trên TV |
 
 Điều hướng: **Bottom navigation** 4 tab (Trang chủ · Danh mục · Yêu thích · Cài đặt).
 Chi tiết và trình phát là màn hình toàn màn hình.
@@ -182,6 +182,22 @@ OTA tải APK vào `cache/updates`, xác thực SHA-256 (GitHub cung cấp `dige
 - Sửa: điện thoại vừa mở app không còn hiện nhầm "TV chưa phát phim nào" khi TV đang chiếu.
 - Bản phát hành: `AuraFlixMobile-1.1.0.apk` (versionCode 5) — cần TV **v1.2.0** trở lên.
 - Chi tiết giao thức & bảo mật: [`CAST.md`](CAST.md).
+
+### Thay đổi v1.2.0 — phát trên TV trong trình phát
+
+- Nút **Phát trên TV** trong trình phát và sheet chọn phim từ lịch sử xem của TV.
+- Thanh "TV đã kết nối → Chọn phim" khi TV rảnh; bộ điều khiển có nút chọn phim khác.
+- Thông báo gửi lệnh/mất kết nối dạng snackbar ở mọi màn hình.
+- Bản phát hành: `AuraFlixMobile-1.2.0.apk` (versionCode 6) — cần TV **v1.3.0** trở lên.
+
+### Thay đổi v1.3.0 — nhớ thiết bị, tự kết nối lại
+
+- **Tự kết nối lại TV đã lưu khi mở app** bằng token; không hỏi PIN nếu thiết bị còn trong danh sách.
+- **Nhớ nhiều TV**, màn *Kết nối TV* có mục **TV đã lưu** để chọn lại hoặc xoá.
+- TV đổi IP: tự quét LAN và khớp theo ID thiết bị.
+- TV xoá thiết bị/đổi PIN: báo rõ và cho nhập PIN lại.
+- Sửa lỗi nhập IP thủ công (`/info` luôn trả rỗng trước đây).
+- Bản phát hành: `AuraFlixMobile-1.3.0.apk` (versionCode 7) — cần TV **v1.4.0** để quản lý danh sách thiết bị.
 
 ## 7. Khác biệt so với bản TV
 

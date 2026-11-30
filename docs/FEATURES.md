@@ -1,6 +1,6 @@
 # AuraFlix TV — Hướng dẫn tính năng chi tiết
 
-> Phiên bản tài liệu: **1.1.3** (versionCode 5)
+> Phiên bản tài liệu: **1.4.0** (versionCode 8)
 > Nền tảng: Android TV / Google TV / TV Box · Android 5.0 (API 21) trở lên
 > Đã kiểm thử: N5Max · Amlogic S905X2 · Android 9 · 1920×1080 · remote + chuột + bàn phím USB
 
@@ -238,7 +238,7 @@ Nguồn cập nhật: GitHub Releases của `haokiet97/auraflix_tv_release`.
 - Lịch sử xem: slug phim, tên, poster, tập, nguồn, vị trí, thời lượng, thời điểm.
 - Danh sách yêu thích.
 - Cài đặt: nguồn ưu tiên, chế độ xem tiếp, domain API.
-- Điều khiển từ điện thoại: trạng thái bật/tắt, tên TV, PIN 6 số và danh sách token đã cấp.
+- Điều khiển từ điện thoại: trạng thái bật/tắt, tên TV, PIN 6 số và danh sách thiết bị đã ghép (ID, tên, IP, token, lần cuối).
 - Cache HTTP (OkHttp) và cache ảnh (Coil) để tăng tốc tải lại.
 
 Không có tài khoản, không gửi dữ liệu cá nhân lên máy chủ. Xoá lịch sử trong Cài đặt chỉ xoá dữ liệu cục bộ.
@@ -265,6 +265,8 @@ Không có tài khoản, không gửi dữ liệu cá nhân lên máy chủ. Xo�
 
 | Phiên bản | Nội dung chính |
 |---|---|
+| **1.4.0** | **Nhớ thiết bị điều khiển**: TV lưu danh sách điện thoại đã ghép, xoá từng thiết bị, không nhập PIN lại khi thiết bị còn trong danh sách ([CAST.md](CAST.md), [ghi chú](RELEASE_NOTES_v1.4.0.md)) |
+| 1.3.0 | **Điện thoại chọn phim/phát trên TV**; TV chia sẻ kho phim gần đây, chuyển phim mượt hơn ([ghi chú](RELEASE_NOTES_v1.3.0.md)) |
 | **1.2.0** | **Điều khiển bằng điện thoại** trong cùng Wi-Fi: ghép cặp PIN, chọn phim/phát trên TV từ mobile, tua/chuyển tập từ điện thoại ([CAST.md](CAST.md), [ghi chú](RELEASE_NOTES_v1.2.0.md)) |
 | 1.1.3 | **Giữ ◀/▶ để tua tăng tốc** (10→60 giây/bước), OSD tổng thời lượng tua; tài liệu tính năng chi tiết |
 | *chưa phát hành* | **Điều khiển bằng điện thoại** trong cùng Wi-Fi: ghép cặp PIN, chọn phim/phát trên TV từ mobile, tua/chuyển tập từ điện thoại ([CAST.md](CAST.md)) |
